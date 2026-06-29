@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NextStep Pro — Plateforme stratégique d'accompagnement professionnel. Certifications, orientation de carrière et reconversion pour bâtir un avenir solide." />
+  <meta name="keywords" content="certifications professionnelles, orientation carrière, reconversion, PMP, AWS, cybersécurité, ERP, data analysis" />
+  <meta property="og:title" content="NextStep Pro — Le bon choix aujourd'hui. La bonne carrière demain." />
+  <meta property="og:description" content="Certifications stratégiques, orientation de carrière et reconversion professionnelle." />
+  <meta property="og:type" content="website" />
+  <title>NextStep Pro — Le bon choix aujourd'hui. La bonne carrière demain.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript">
+    // ⚙️ CONFIGURATION EMAILJS — Remplacez ces valeurs après inscription sur emailjs.com
+    window.EMAILJS_CONFIG = {
+      publicKey:   'VOTRE_PUBLIC_KEY',    // Account > API Keys
+      serviceId:   'VOTRE_SERVICE_ID',    // Email Services > votre service
+      templateId:  'VOTRE_TEMPLATE_ID'    // Email Templates > votre template
+    };
+  </script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="NextStep Pro - Accueil">
+        <span class="nav__logo-mark">N</span>
+        <span class="nav__logo-text">NextStep<em>Pro</em></span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#etudiants">Étudiants</a></li>
+        <li><a href="#reconversion">Reconversion</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#temoignages">Témoignages</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--ghost">Se connecter</a>
+        <a href="#hero" class="btn btn--gold">Commencer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#etudiants">Étudiants</a></li>
+      <li><a href="#reconversion">Reconversion</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#temoignages">Témoignages</a></li>
+      <li><a href="#contact" class="btn btn--gold" style="display:inline-block;margin-top:1rem;">Commencer</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Section principale">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content" data-animate="fadeUp">
+          <div class="hero__badge">
+            <span class="hero__badge-dot"></span>
+            Plateforme #1 d'orientation certifiante en Afrique francophone
+          </div>
+          <h1 class="hero__title">
+            Construisez votre<br />
+            <span class="hero__title-accent">avenir professionnel</span><br />
+            avec stratégie.
+          </h1>
+          <p class="hero__subtitle">
+            Le bon choix aujourd'hui. La bonne carrière demain.
+          </p>
+          <p class="hero__desc">
+            Certifications stratégiques, orientation de carrière et reconversion professionnelle pour bâtir un avenir solide et compétitif — adapté au marché africain et international.
+          </p>
+          <div class="hero__ctas">
+            <a href="#parcours" class="btn btn--gold btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              Explorer les certifications
+            </a>
+            <a href="#contact" class="btn btn--outline btn--lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Réserver un accompagnement
+            </a>
+          </div>
+          <div class="hero__trust">
+            <div class="hero__trust-item">
+              <span class="hero__trust-num" data-count="12000">0</span><span>+</span>
+              <span class="hero__trust-label">Professionnels guidés</span>
+            </div>
+            <div class="hero__trust-divider" aria-hidden="true"></div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-num" data-count="85">0</span><span>%</span>
+              <span class="hero__trust-label">Taux de réussite</span>
+            </div>
+            <div class="hero__trust-divider" aria-hidden="true"></div>
+            <div class="hero__trust-item">
+              <span class="hero__trust-num" data-count="40">0</span><span>+</span>
+              <span class="hero__trust-label">Certifications couvertes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-animate="fadeLeft" aria-hidden="true">
+          <div class="hero__card hero__card--main glass">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"
+              alt="Équipe multiculturelle de professionnels en réunion"
+              class="hero__card-img"
+              loading="eager"
+            />
+            <div class="hero__card-overlay">
+              <div class="hero__card-badge gold-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                Parcours recommandé
+              </div>
+            </div>
+          </div>
+          <div class="hero__card hero__card--float glass">
+            <div class="float-card__icon emerald">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <div class="float-card__title">Salaire moyen +42%</div>
+              <div class="float-card__sub">après certification PMP</div>
+            </div>
+          </div>
+          <div class="hero__card hero__card--float2 glass">
+            <div class="float-card__avatars">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=40&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&q=80" alt="" />
+              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=40&q=80" alt="" />
+            </div>
+            <div class="float-card__text">+240 inscrits ce mois</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ POURQUOI ═══════════════════════════════ -->
+    <section class="why" id="pourquoi" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-header" data-animate="fadeUp">
+          <div class="section-eyebrow">Valeur des certifications</div>
+          <h2 class="section-title" id="why-title">Pourquoi les certifications<br /><span class="accent-gold">changent tout ?</span></h2>
+          <p class="section-desc">Dans un marché compétitif, la certification professionnelle n'est plus un luxe — c'est une nécessité stratégique.</p>
+        </div>
+
+        <div class="why__grid">
+          <div class="why__card" data-animate="fadeUp" data-delay="0">
+            <div class="why__icon why__icon--blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="why__stat" data-count="42">0</div>
+            <div class="why__stat-unit">%</div>
+            <h3 class="why__label">Augmentation salariale</h3>
+            <p class="why__desc">Les professionnels certifiés PMP, AWS ou CISA négocient en moyenne 42% de salaire en plus que leurs homologues non certifiés.</p>
+          </div>
+          <div class="why__card" data-animate="fadeUp" data-delay="100">
+            <div class="why__icon why__icon--gold">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="why__stat" data-count="3">0</div>
+            <div class="why__stat-unit">x</div>
+            <h3 class="why__label">Meilleure employabilité</h3>
+            <p class="why__desc">Un CV certifié est 3 fois plus susceptible d'être retenu par les recruteurs internationaux lors des premières sélections.</p>
+          </div>
+          <div class="why__card" data-animate="fadeUp" data-delay="200">
+            <div class="why__icon why__icon--emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="why__stat" data-count="60">0</div>
+            <div class="why__stat-unit">+</div>
+            <h3 class="why__label">Pays reconnus</h3>
+            <p class="why__desc">Les certifications professionnelles majeures (PMI, ISC², Microsoft, AWS) sont reconnues dans plus de 60 pays, ouvrant les portes à la mobilité internationale.</p>
+          </div>
+          <div class="why__card" data-animate="fadeUp" data-delay="300">
+            <div class="why__icon why__icon--blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="why__stat" data-count="91">0</div>
+            <div class="why__stat-unit">%</div>
+            <h3 class="why__label">Sécurité professionnelle</h3>
+            <p class="why__desc">91% des responsables RH affirment que les certifications sont un critère déterminant dans leurs décisions de promotion interne.</p>
+          </div>
+          <div class="why__card" data-animate="fadeUp" data-delay="400">
+            <div class="why__icon why__icon--gold">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="why__stat" data-count="78">0</div>
+            <div class="why__stat-unit">%</div>
+            <h3 class="why__label">Avantage concurrentiel</h3>
+            <p class="why__desc">78% des professionnels certifiés déclarent avoir obtenu une promotion ou un nouveau poste dans les 12 mois suivant leur certification.</p>
+          </div>
+          <div class="why__card why__card--cta" data-animate="fadeUp" data-delay="500">
+            <div class="why__cta-inner">
+              <div class="why__cta-icon">🎯</div>
+              <h3>Trouvez votre certification idéale</h3>
+              <p>Notre algorithme analyse votre profil et vous recommande les certifications à plus fort impact.</p>
+              <a href="#parcours" class="btn btn--gold">Découvrir mon parcours</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PARCOURS ═══════════════════════════════ -->
+    <section class="parcours" id="parcours" aria-labelledby="parcours-title">
+      <div class="container">
+        <div class="section-header" data-animate="fadeUp">
+          <div class="section-eyebrow">Secteurs & Certifications</div>
+          <h2 class="section-title" id="parcours-title">Parcours professionnels<br /><span class="accent-gold">par secteur</span></h2>
+          <p class="section-desc">Explorez les certifications les plus demandées par secteur, avec salaires moyens et perspectives de croissance.</p>
+        </div>
+
+        <div class="parcours__filters" role="tablist" aria-label="Filtres de secteurs">
+          <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Tous les secteurs</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="tech">IT & Cloud</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="gestion">Gestion</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="finance">Finance</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="ingenierie">Ingénierie</button>
+        </div>
+
+        <div class="parcours__grid" id="parcoursGrid">
+
+          <article class="parcours__card" data-category="gestion" data-animate="fadeUp">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #0A2540, #1a4a7a);">
+              <div class="parcours__card-icon">📋</div>
+              <div class="parcours__card-demand high">Très forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Gestion de Projet</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">3 500 – 8 000 €/mois</span>
+              </div>
+              <ul class="parcours__certs" aria-label="Certifications recommandées">
+                <li><span class="cert-badge pmp">PMP</span> Project Management Professional</li>
+                <li><span class="cert-badge prince2">PRINCE2</span> Projects in Controlled Envs</li>
+                <li><span class="cert-badge agile">PMI-ACP</span> Agile Certified Practitioner</li>
+                <li><span class="cert-badge scrum">SCRUM</span> Scrum Master Certified</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:88%"></div></div>
+                <span class="growth-pct">88%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="tech" data-animate="fadeUp" data-delay="100">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #FF9900, #c77700);">
+              <div class="parcours__card-icon">☁️</div>
+              <div class="parcours__card-demand high">Très forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Cloud Computing</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">4 000 – 9 500 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge aws">AWS</span> Solutions Architect</li>
+                <li><span class="cert-badge azure">Azure</span> AZ-900 / AZ-104</li>
+                <li><span class="cert-badge gcp">GCP</span> Google Cloud Professional</li>
+                <li><span class="cert-badge k8s">K8s</span> Kubernetes Administrator</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:94%"></div></div>
+                <span class="growth-pct">94%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="tech" data-animate="fadeUp" data-delay="200">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #c0392b, #8e1a10);">
+              <div class="parcours__card-icon">🔐</div>
+              <div class="parcours__card-demand high">Très forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Cybersécurité</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">4 500 – 10 000 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge cissp">CISSP</span> Certified Info Systems Security</li>
+                <li><span class="cert-badge cisa">CISA</span> Certified Info Systems Auditor</li>
+                <li><span class="cert-badge ceh">CEH</span> Certified Ethical Hacker</li>
+                <li><span class="cert-badge sec">SEC+</span> CompTIA Security+</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:96%"></div></div>
+                <span class="growth-pct">96%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="gestion tech" data-animate="fadeUp" data-delay="300">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #00A86B, #007a4d);">
+              <div class="parcours__card-icon">⚙️</div>
+              <div class="parcours__card-demand med">Forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">ERP & Systèmes</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">3 200 – 7 500 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge sap">SAP</span> SAP S/4HANA Consultant</li>
+                <li><span class="cert-badge d365">D365</span> MB-310 Finance & Ops</li>
+                <li><span class="cert-badge oracle">ORA</span> Oracle ERP Cloud</li>
+                <li><span class="cert-badge odoo">OOD</span> Odoo Certified</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:79%"></div></div>
+                <span class="growth-pct">79%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="tech" data-animate="fadeUp" data-delay="400">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #7B2FBE, #4a1a7a);">
+              <div class="parcours__card-icon">📊</div>
+              <div class="parcours__card-demand high">Très forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Data Analysis</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">3 800 – 8 500 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge da">DA-100</span> Power BI Data Analyst</li>
+                <li><span class="cert-badge google">GDA</span> Google Data Analytics</li>
+                <li><span class="cert-badge tableau">TAB</span> Tableau Desktop Specialist</li>
+                <li><span class="cert-badge sql">SQL</span> Advanced SQL Certified</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:92%"></div></div>
+                <span class="growth-pct">92%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="finance" data-animate="fadeUp" data-delay="500">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #D4AF37, #a08020);">
+              <div class="parcours__card-icon">💹</div>
+              <div class="parcours__card-demand med">Forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Finance & Comptabilité</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">3 000 – 7 000 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge cfa">CFA</span> Chartered Financial Analyst</li>
+                <li><span class="cert-badge acca">ACCA</span> Assoc. Chartered Accountant</li>
+                <li><span class="cert-badge fmva">FMVA</span> Financial Modeling & Valuation</li>
+                <li><span class="cert-badge cpa">CPA</span> Certified Public Accountant</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:74%"></div></div>
+                <span class="growth-pct">74%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="ingenierie" data-animate="fadeUp" data-delay="600">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #5D4037, #3e2723);">
+              <div class="parcours__card-icon">🏗️</div>
+              <div class="parcours__card-demand med">Forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">BTP & Construction</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">2 800 – 6 500 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge bim">BIM</span> Building Info Modeling</li>
+                <li><span class="cert-badge lean">LEAN</span> Lean Construction</li>
+                <li><span class="cert-badge green">LEED</span> Green Building Certified</li>
+                <li><span class="cert-badge pmp">PMP</span> Project Mgmt (Construction)</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:68%"></div></div>
+                <span class="growth-pct">68%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+          <article class="parcours__card" data-category="ingenierie" data-animate="fadeUp" data-delay="700">
+            <div class="parcours__card-header" style="background: linear-gradient(135deg, #0097A7, #006064);">
+              <div class="parcours__card-icon">📡</div>
+              <div class="parcours__card-demand med">Forte demande</div>
+            </div>
+            <div class="parcours__card-body">
+              <h3 class="parcours__card-title">Télécommunications</h3>
+              <div class="parcours__card-salary">
+                <span class="salary-label">Salaire moyen</span>
+                <span class="salary-amount">3 000 – 7 200 €/mois</span>
+              </div>
+              <ul class="parcours__certs">
+                <li><span class="cert-badge cisco">CCNA</span> Cisco Networking Associate</li>
+                <li><span class="cert-badge cisco">CCNP</span> Cisco Network Professional</li>
+                <li><span class="cert-badge5g">5G</span> 5G Network Specialist</li>
+                <li><span class="cert-badge itil">ITIL</span> IT Infrastructure Library</li>
+              </ul>
+              <div class="parcours__growth">
+                <span>Croissance</span>
+                <div class="growth-bar"><div class="growth-fill" style="width:71%"></div></div>
+                <span class="growth-pct">71%</span>
+              </div>
+            </div>
+            <a href="#contact" class="parcours__card-cta">Voir le parcours <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ ÉTUDIANTS ═══════════════════════════════ -->
+    <section class="etudiants" id="etudiants" aria-labelledby="etudiants-title">
+      <div class="container">
+        <div class="etudiants__inner">
+          <div class="etudiants__content" data-animate="fadeUp">
+            <div class="section-eyebrow">Orientation étudiante</div>
+            <h2 class="section-title" id="etudiants-title">Choisissez votre carrière<br /><span class="accent-gold">avec clarté</span></h2>
+            <p class="section-desc">Vous êtes étudiant et vous ne savez pas quelle direction prendre ? Notre plateforme vous guide pas à pas vers une carrière alignée avec votre profil et les réalités du marché.</p>
+
+            <ul class="etudiants__features">
+              <li>
+                <div class="feature-icon emerald"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+                <div>
+                  <strong>Quiz d'orientation intelligente</strong>
+                  <span>Analysez vos aptitudes, valeurs et intérêts en 10 minutes</span>
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                <div>
+                  <strong>Recommandations de métiers</strong>
+                  <span>Métiers alignés avec les tendances du marché africain</span>
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div>
+                <div>
+                  <strong>Feuilles de route par secteur</strong>
+                  <span>Plan détaillé des formations et certifications à obtenir</span>
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon emerald"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+                <div>
+                  <strong>Cartographie des compétences</strong>
+                  <span>Visualisez les compétences clés par domaine et niveau</span>
+                </div>
+              </li>
+            </ul>
+
+            <a href="#contact" class="btn btn--gold btn--lg">Démarrer mon orientation gratuite</a>
+          </div>
+
+          <div class="etudiants__visual" data-animate="fadeLeft">
+            <div class="quiz-card glass">
+              <div class="quiz-card__header">
+                <span class="quiz-step">Question 3 / 8</span>
+                <div class="quiz-progress"><div class="quiz-progress-fill" style="width:37.5%"></div></div>
+              </div>
+              <h4 class="quiz-card__question">Quel environnement de travail vous attire le plus ?</h4>
+              <div class="quiz-options">
+                <label class="quiz-option"><input type="radio" name="q3" /> <span>Environnement technique & analytique</span></label>
+                <label class="quiz-option quiz-option--selected"><input type="radio" name="q3" checked /> <span>Gestion d'équipes & leadership</span></label>
+                <label class="quiz-option"><input type="radio" name="q3" /> <span>Finance, chiffres & stratégie</span></label>
+                <label class="quiz-option"><input type="radio" name="q3" /> <span>Innovation & entrepreneuriat</span></label>
+              </div>
+              <button class="btn btn--gold" style="width:100%;margin-top:1rem;">Question suivante →</button>
+            </div>
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&q=80"
+              alt="Étudiants africains et internationaux travaillant ensemble"
+              class="etudiants__img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ RECONVERSION ═══════════════════════════════ -->
+    <section class="reconversion" id="reconversion" aria-labelledby="reconversion-title">
+      <div class="container">
+        <div class="section-header" data-animate="fadeUp">
+          <div class="section-eyebrow">Reconversion professionnelle</div>
+          <h2 class="section-title" id="reconversion-title">Réinventez votre<br /><span class="accent-emerald">carrière</span></h2>
+          <p class="section-desc">Changer de secteur n'est pas une prise de risque — c'est une décision stratégique quand elle est bien préparée.</p>
+        </div>
+
+        <div class="reconversion__steps">
+          <div class="reconversion__step" data-animate="fadeUp" data-delay="0">
+            <div class="step__num">01</div>
+            <div class="step__content">
+              <h3>Audit de compétences</h3>
+              <p>Identifiez vos compétences actuelles et leur transférabilité vers votre secteur cible. Notre outil analyse 200+ compétences métier.</p>
+              <div class="step__tags"><span>Bilan</span><span>Analyse</span><span>Cartographie</span></div>
+            </div>
+          </div>
+          <div class="reconversion__step" data-animate="fadeUp" data-delay="150">
+            <div class="step__num">02</div>
+            <div class="step__content">
+              <h3>Définir votre cible</h3>
+              <p>Choisissez votre nouveau secteur en fonction du marché, de votre profil et de vos ambitions. Nous vous aidons à évaluer la faisabilité.</p>
+              <div class="step__tags"><span>Marché</span><span>Faisabilité</span><span>Objectif</span></div>
+            </div>
+          </div>
+          <div class="reconversion__step" data-animate="fadeUp" data-delay="300">
+            <div class="step__num">03</div>
+            <div class="step__content">
+              <h3>Plan de certifications</h3>
+              <p>Recevez un plan structuré des certifications à obtenir pour votre transition, priorisées par impact et délai réaliste.</p>
+              <div class="step__tags"><span>Certifications</span><span>Planning</span><span>Priorités</span></div>
+            </div>
+          </div>
+          <div class="reconversion__step" data-animate="fadeUp" data-delay="450">
+            <div class="step__num">04</div>
+            <div class="step__content">
+              <h3>Accompagnement & suivi</h3>
+              <p>Bénéficiez d'un suivi personnalisé avec un mentor expert de votre secteur cible jusqu'à votre première opportunité.</p>
+              <div class="step__tags"><span>Mentor</span><span>Suivi</span><span>Réseau</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reconversion__examples">
+          <h3 class="reconversion__examples-title">Transitions réussies sur notre plateforme</h3>
+          <div class="transitions__grid">
+            <div class="transition__card">
+              <span class="trans-from">Comptable</span>
+              <span class="trans-arrow">→</span>
+              <span class="trans-to">Data Analyst</span>
+              <span class="trans-time">8 mois</span>
+            </div>
+            <div class="transition__card">
+              <span class="trans-from">Ingénieur BTP</span>
+              <span class="trans-arrow">→</span>
+              <span class="trans-to">Chef de Projet IT</span>
+              <span class="trans-time">6 mois</span>
+            </div>
+            <div class="transition__card">
+              <span class="trans-from">Banquier</span>
+              <span class="trans-arrow">→</span>
+              <span class="trans-to">Consultant ERP</span>
+              <span class="trans-time">10 mois</span>
+            </div>
+            <div class="transition__card">
+              <span class="trans-from">Téléconseiller</span>
+              <span class="trans-arrow">→</span>
+              <span class="trans-to">Cybersécurité</span>
+              <span class="trans-time">12 mois</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ TÉMOIGNAGES ═══════════════════════════════ -->
+    <section class="temoignages" id="temoignages" aria-labelledby="temo-title">
+      <div class="container">
+        <div class="section-header" data-animate="fadeUp">
+          <div class="section-eyebrow">Témoignages</div>
+          <h2 class="section-title" id="temo-title">Ils ont transformé<br /><span class="accent-gold">leur carrière</span></h2>
+        </div>
+
+        <div class="temo__grid">
+          <article class="temo__card" data-animate="fadeUp" data-delay="0">
+            <div class="temo__stars" aria-label="5 étoiles">★★★★★</div>
+            <blockquote class="temo__quote">"Grâce à NextStep Pro, j'ai obtenu ma certification PMP en 4 mois et négocié une augmentation de 55%. Le parcours était exactement adapté à mon profil."</blockquote>
+            <div class="temo__author">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=60&q=80" alt="Aminata Diallo" loading="lazy" />
+              <div>
+                <strong>Aminata Diallo</strong>
+                <span>Chef de Projet Senior, Dakar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="temo__card" data-animate="fadeUp" data-delay="150">
+            <div class="temo__stars" aria-label="5 étoiles">★★★★★</div>
+            <blockquote class="temo__quote">"J'étais comptable depuis 8 ans. En 10 mois avec NextStep Pro, j'ai obtenu la certification Power BI et je travaille maintenant comme Data Analyst. Incroyable."</blockquote>
+            <div class="temo__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80" alt="Kwame Asante" loading="lazy" />
+              <div>
+                <strong>Kwame Asante</strong>
+                <span>Data Analyst, Accra</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="temo__card" data-animate="fadeUp" data-delay="300">
+            <div class="temo__stars" aria-label="5 étoiles">★★★★★</div>
+            <blockquote class="temo__quote">"Le quiz d'orientation a été une révélation. En tant qu'étudiante en économie, je ne savais pas que la cybersécurité correspondait autant à mon profil. Aujourd'hui certifiée CompTIA."</blockquote>
+            <div class="temo__author">
+              <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=60&q=80" alt="Fatima Al-Rashid" loading="lazy" />
+              <div>
+                <strong>Fatima Al-Rashid</strong>
+                <span>Analyste Cybersécurité, Abidjan</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="temo__card" data-animate="fadeUp" data-delay="450">
+            <div class="temo__stars" aria-label="5 étoiles">★★★★★</div>
+            <blockquote class="temo__quote">"L'accompagnement personnalisé de NextStep Pro m'a aidé à structurer ma transition de l'ingénierie vers le Cloud. AWS Solutions Architect obtenu en 6 mois, poste décroché en Europe."</blockquote>
+            <div class="temo__author">
+              <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=60&q=80" alt="Chen Wei" loading="lazy" />
+              <div>
+                <strong>Chen Wei</strong>
+                <span>Cloud Architect, Paris</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ BLOG ═══════════════════════════════ -->
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-header" data-animate="fadeUp">
+          <div class="section-eyebrow">Ressources & Insights</div>
+          <h2 class="section-title" id="blog-title">Le Blog <span class="accent-gold">NextStep Pro</span></h2>
+          <p class="section-desc">Stratégies de carrière, tendances certifications et analyses du marché international.</p>
+        </div>
+
+        <div class="blog__grid">
+          <article class="blog__card blog__card--featured" data-animate="fadeUp">
+            <div class="blog__card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=700&q=80" alt="Top certifications 2026" loading="lazy" />
+              <span class="blog__tag">Tendances</span>
+            </div>
+            <div class="blog__card-body">
+              <div class="blog__meta"><span>15 juin 2026</span> · <span>8 min</span></div>
+              <h3>Les 10 certifications les plus rentables en 2026</h3>
+              <p>De l'IA générative à la cybersécurité, découvrez quelles certifications offrent le meilleur retour sur investissement cette année selon les données du marché mondial.</p>
+              <a href="#" class="blog__read-more">Lire l'article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="blog__card" data-animate="fadeUp" data-delay="100">
+            <div class="blog__card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1553484771-047a44eee27b?w=400&q=80" alt="Reconversion professionnelle" loading="lazy" />
+              <span class="blog__tag">Reconversion</span>
+            </div>
+            <div class="blog__card-body">
+              <div class="blog__meta"><span>8 juin 2026</span> · <span>6 min</span></div>
+              <h3>5 stratégies de reconversion qui marchent en Afrique</h3>
+              <p>Comment réussir une transition professionnelle dans le contexte africain avec les certifications comme levier.</p>
+              <a href="#" class="blog__read-more">Lire l'article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+
+          <article class="blog__card" data-animate="fadeUp" data-delay="200">
+            <div class="blog__card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80" alt="Compétences rentables" loading="lazy" />
+              <span class="blog__tag">Compétences</span>
+            </div>
+            <div class="blog__card-body">
+              <div class="blog__meta"><span>1 juin 2026</span> · <span>5 min</span></div>
+              <h3>Les compétences les plus rentables sur le marché en 2026</h3>
+              <p>Data science, IA, Cloud, cybersécurité : quelles compétences rapportent le plus aujourd'hui ?</p>
+              <a href="#" class="blog__read-more">Lire l'article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ CTA BANNER ═══════════════════════════════ -->
+    <section class="cta-banner" aria-labelledby="cta-title">
+      <div class="cta-banner__bg" aria-hidden="true"></div>
+      <div class="container cta-banner__inner" data-animate="fadeUp">
+        <div class="cta-banner__content">
+          <h2 id="cta-title">Prêt à construire votre avenir ?</h2>
+          <p>Rejoignez 12 000+ professionnels qui ont fait le bon choix avec NextStep Pro.</p>
+          <div class="cta-banner__btns">
+            <a href="#contact" class="btn btn--gold btn--lg">Réserver mon accompagnement</a>
+            <a href="#parcours" class="btn btn--outline-white btn--lg">Explorer les parcours</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__inner">
+          <div class="contact__content" data-animate="fadeUp">
+            <div class="section-eyebrow">Contact & Accompagnement</div>
+            <h2 class="section-title" id="contact-title">Parlons de votre<br /><span class="accent-gold">prochain pas</span></h2>
+            <p>Notre équipe de conseillers certifiés est disponible pour un entretien d'orientation gratuit de 30 minutes.</p>
+            <ul class="contact__info">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.88-.88a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +225 07 59 31 99 48</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> contact@nextstreppro.com</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Abidjan, Dakar, Paris — et partout en ligne</li>
+            </ul>
+          </div>
+          <form class="contact__form glass" data-animate="fadeLeft" novalidate aria-label="Formulaire de contact">
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email professionnel</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required autocomplete="email" />
+              <span class="form-error" id="email-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="secteur">Secteur d'intérêt</label>
+              <select id="secteur" name="secteur" required>
+                <option value="">Choisissez un secteur</option>
+                <option>Gestion de projet</option>
+                <option>Cloud Computing</option>
+                <option>Cybersécurité</option>
+                <option>ERP & Systèmes</option>
+                <option>Data Analysis</option>
+                <option>Finance & Comptabilité</option>
+                <option>BTP</option>
+                <option>Télécommunications</option>
+                <option>Supply Chain</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Votre situation actuelle</label>
+              <textarea id="message" name="message" rows="3" placeholder="Décrivez votre profil et vos ambitions..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold" style="width:100%">Demander mon orientation gratuite →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__newsletter">
+      <div class="container footer__newsletter-inner">
+        <div>
+          <h3>Restez informé des tendances certifiantes</h3>
+          <p>Analyses marché, nouvelles certifications, opportunités — chaque semaine.</p>
+        </div>
+        <form class="newsletter-form" novalidate aria-label="Inscription newsletter">
+          <div style="display:flex;flex-direction:column;gap:4px;flex:1;">
+            <input type="email" placeholder="votre@email.com" required aria-label="Email newsletter" id="newsletter-email" />
+            <span class="form-error" id="newsletter-error" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn--gold">S'abonner</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__main">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo footer__logo">
+            <span class="nav__logo-mark">N</span>
+            <span class="nav__logo-text">NextStep<em>Pro</em></span>
+          </a>
+          <p class="footer__tagline">Le bon choix aujourd'hui.<br />La bonne carrière demain.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Parcours</h4>
+          <ul>
+            <li><a href="#">Gestion de Projet</a></li>
+            <li><a href="#">Cloud Computing</a></li>
+            <li><a href="#">Cybersécurité</a></li>
+            <li><a href="#">ERP & Systèmes</a></li>
+            <li><a href="#">Data Analysis</a></li>
+            <li><a href="#">Finance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Plateforme</h4>
+          <ul>
+            <li><a href="#">Orientation étudiante</a></li>
+            <li><a href="#">Reconversion</a></li>
+            <li><a href="#">Blog & Ressources</a></li>
+            <li><a href="#">À propos de nous</a></li>
+            <li><a href="#">Nos conseillers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">CGU</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2026 NextStep Pro. Tous droits réservés.</p>
+        <p>Construit avec ambition pour les professionnels africains et au-delà.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
